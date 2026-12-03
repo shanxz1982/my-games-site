@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>汽车涂装模拟 · 车漆工坊</title>
+  <meta name="description" content="在深色展台上预览车漆与改色膜。挑选特斯拉、蔚来风格示意车型，切换亮光、金属、哑光、缎面、珠光和贴膜质感，拖拽旋转查看上车效果。">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8E%AE%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="../../assets/hub.css">
+  <link rel="stylesheet" href="style.css">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5858501694829530" crossorigin="anonymous"></script>
+</head>
+<body class="paint-body">
+  <div class="page-layout paint-page">
+    <aside class="ad-rail ad-rail--left" aria-label="广告 · 左栏">
+      <div class="ad-slot ad-slot--sidebar" role="complementary" aria-label="广告 · 左侧">
+        <ins class="adsbygoogle"
+             style="display:block;width:160px;height:600px"
+             data-ad-client="ca-pub-5858501694829530"
+             data-ad-format="vertical"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      </div>
+    </aside>
+
+    <div class="shell">
+      <div class="ad-slot ad-slot--banner" role="complementary" aria-label="广告 · 顶栏">
+        <ins class="adsbygoogle"
+             style="display:block"
+             data-ad-client="ca-pub-5858501694829530"
+             data-ad-format="horizontal"
+             data-full-width-responsive="true"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      </div>
+
+      <div class="studio">
+        <header class="topbar">
+          <a class="back" href="../../">← 游戏站</a>
+          <div class="brand-lockup">
+            <h1>车漆工坊</h1>
+            <p>汽车涂装模拟</p>
+          </div>
+          <div class="spec" id="specReadout">特斯拉 · Model 3 风格</div>
+        </header>
+
+        <div class="stage-wrap">
+          <div class="stage" id="stage">
+            <canvas id="view" aria-label="三维车身预览，可拖拽旋转、滚轮缩放、右键平移"></canvas>
+            <p class="webgl-fail" id="webglFail" hidden>当前环境无法创建 WebGL，三维预览开不起来。请换用支持 WebGL 的浏览器。</p>
+            <div class="stage-tools">
+              <button type="button" class="ghost" id="spinView" aria-pressed="false">转台</button>
+              <button type="button" class="ghost" id="resetView">复位视角</button>
+            </div>
+            <p class="stage-hint">拖拽旋转 · 滚轮缩放 · 右键平移</p>
+          </div>
+          <aside class="dock" aria-label="车型">
+            <div>
+              <h2>车型</h2>
+              <div class="brand-tabs" id="brandTabs" role="group" aria-label="品牌"></div>
+              <div class="model-list" id="modelList"></div>
+            </div>
+            <p class="legal" id="modelNote"></p>
+          </aside>
+        </div>
+
+        <section class="tray" aria-label="涂装">
+          <div class="tray-head">
+            <span class="tray-label">质感</span>
+            <span id="colorName">珍珠白</span>
+          </div>
+          <div class="chips" id="finishRow"></div>
+          <p class="finish-blurb" id="finishBlurb"></p>
+          <div class="tray-label">颜色</div>
+          <div class="swatches" id="swatches"></div>
+          <div class="tray-label">纹样</div>
+          <div class="chips" id="patternRow"></div>
+          <div class="accent-line" id="accentRow">
+            <span class="accent-label">纹样色</span>
+          </div>
+        </section>
+      </div>
+
+      <div class="ad-slot ad-slot--footer" role="complementary" aria-label="广告 · 底栏">
+        <ins class="adsbygoogle"
+             style="display:block"
+             data-ad-client="ca-pub-5858501694829530"
+             data-ad-format="horizontal"
+             data-full-width-responsive="true"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      </div>
+
+      <footer class="site-footer paint-credits">
+        <p>车身是本站原创的风格示意网格，用来比较漆面和改色膜，不是特斯拉或蔚来的官方模型、工程数据或标识。屏幕颜色不能当作实车或印刷色。</p>
+        <p>三维引擎 <a href="https://github.com/mrdoob/three.js">Three.js</a>，MIT 许可，Copyright 2010-2024 Three.js Authors。展台环境光来自 Three.js 自带的 RoomEnvironment。</p>
+      </footer>
+    </div>
+
+    <aside class="ad-rail ad-rail--right" aria-label="广告 · 右栏">
+      <div class="ad-slot ad-slot--sidebar" role="complementary" aria-label="广告 · 右侧">
+        <ins class="adsbygoogle"
+             style="display:block;width:160px;height:600px"
+             data-ad-client="ca-pub-5858501694829530"
+             data-ad-format="vertical"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      </div>
+    </aside>
+  </div>
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "./vendor/three.module.js"
+    }
+  }
+  </script>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

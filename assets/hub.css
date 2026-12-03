@@ -473,6 +473,19 @@ body {
     linear-gradient(145deg, #061a12 0%, #0a1628 50%, #0c1020 100%);
 }
 
+.tile-cover.cover-paint {
+  background:
+    radial-gradient(circle at 42% 42%, rgba(244, 241, 234, 0.42), transparent 46%),
+    radial-gradient(circle at 72% 68%, rgba(196, 50, 44, 0.28), transparent 42%),
+    linear-gradient(155deg, #14161c 0%, #0c0e14 55%, #1a140f 100%);
+}
+.hero-art.theme-paint {
+  background:
+    radial-gradient(circle at 38% 46%, rgba(244, 241, 234, 0.38), transparent 48%),
+    radial-gradient(circle at 70% 58%, rgba(196, 50, 44, 0.22), transparent 46%),
+    linear-gradient(145deg, #101218 0%, #0c0e14 52%, #1a140f 100%);
+}
+
 /* —— AdSense glass wrappers (real <ins> units inside) —— */
 .ad-slot {
   position: relative;
@@ -631,8 +644,13 @@ body:has(.page-layout--stage) {
 .page-layout--stage .hero-actions {
   flex-wrap: nowrap;
 }
+.page-layout--stage .btn-play {
+  flex: 0 0 auto;
+  white-space: nowrap;
+}
 .page-layout--stage .btn-ghost {
   min-width: 0;
+  flex: 1 1 auto;
 }
 .page-layout--stage .hero-art {
   min-height: 0;
