@@ -28,6 +28,7 @@ my-games-site/
 |------|------|------|
 | 时间终结者 | `games/time-stopper/` | 计时停表 + **故事模式** |
 | 投骰子吧！创造我的球会 | `games/dice-football/` | 经理生涯（中超/中甲） |
+| 立绘工作室 | `games/live2d-studio/` | 网页 Live2D。源码在 `live2d-studio/`（AGPL-3.0，改编自 Misakago/langcore-live2d-studio）。默认部件为原创占位图，不含语核酱美术。部件替换保存在浏览器 IndexedDB。 |
 
 ### TIME STOPPER · 英灵殿 / 挑战
 
