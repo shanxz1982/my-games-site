@@ -1,0 +1,27 @@
+立绘工作室 / Live2D Studio
+Copyright (C) 2026 Shan (shanxz1982) — modifications and original placeholder artwork.
+
+This program is a modified version of:
+  langcore-live2d-studio
+  Copyright (C) 2026 Misakago / LangCore Live2D Studio Contributors
+  https://github.com/Misakago/langcore-live2d-studio
+
+The engine, studio UI, and build tooling are licensed under the
+GNU Affero General Public License v3.0. See LICENSE.
+
+Modifications in this copy:
+- Original placeholder character "圆圆" (geometric layers and rig.json).
+  The upstream 语核酱 character artwork, layered PNGs, character rig.json,
+  and docs showcase images (CC BY-NC-ND 4.0) are not included.
+- Each rig part can be replaced with a local image. Replacements are stored
+  in the browser (IndexedDB) and are not uploaded.
+- Packaged as a relative-base static site for GitHub Pages.
+
+Corresponding source for this modified version is in the same repository:
+  https://github.com/shanxz1982/my-games-site
+  directory: live2d-studio/
+
+MediaPipe Face Landmarker (public/mediapipe) remains under the Apache License 2.0.
+
+The placeholder PNGs and rig.json under public/model/ are original works
+included so this AGPL program can run. Replace them with your own art.
